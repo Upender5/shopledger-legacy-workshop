@@ -1,5 +1,5 @@
 {
-  "nextOrderId": 1009,
+  "nextOrderId": 1010,
   "nextSettlementId": 505,
   "products": [
     {
@@ -58,7 +58,7 @@
       "unit": "jar",
       "hsn": "1508",
       "price": 1120,
-      "stock": 9,
+      "stock": 8,
       "reserved": 1,
       "reorderLevel": 8
     },
@@ -449,6 +449,31 @@
       "discount": 0,
       "tax": 90,
       "total": 590
+    },
+    {
+      "id": 1009,
+      "date": "28/11/2026",
+      "customer": "Upender",
+      "customerId": null,
+      "paymentMode": "cash",
+      "status": "cancelled",
+      "items": [
+        {
+          "id": 5,
+          "sku": "OIL-002",
+          "name": "Cold-Pressed Groundnut Oil 5L",
+          "hsn": "1508",
+          "price": 1120,
+          "qty": 1
+        }
+      ],
+      "coupon": "SAVE10",
+      "subtotal": 1120,
+      "discount": 112,
+      "tax": 50.4,
+      "total": 1058.4,
+      "cancelledAt": "28/11/2026",
+      "cancelReason": "Cancelled from Order Register"
     }
   ],
   "settlements": [
@@ -490,6 +515,16 @@
     }
   ],
   "auditLog": [
+    {
+      "ts": "2026-11-28T11:31:37.325Z",
+      "action": "ORDER_CANCELLED",
+      "details": "Order #1009 cancelled"
+    },
+    {
+      "ts": "2026-11-28T11:18:56.727Z",
+      "action": "ORDER_CREATED",
+      "details": "Order #1009 (Upender) ₹1058.40"
+    },
     {
       "ts": "2022-03-15T14:22:10.000Z",
       "action": "ORDER_CREATED",
